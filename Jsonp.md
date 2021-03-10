@@ -54,7 +54,9 @@ fetch('https://suggest-bar.daum.net/suggest?limit=10&mode=json&code=utf_in_out&q
       console.log(data)
     }
   </script>
-  <script src="https://suggest-bar.daum.net/suggest?callback=parseResponse&limit=10&mode=json&code=utf_in_out&q=abc&id=shoppinghow_suggest"></script>
+  <script
+    src="https://suggest-bar.daum.net/suggest?callback=parseResponse&limit=10&mode=json&code=utf_in_out&q=abc&id=shoppinghow_suggest">
+  </script>
 ```
 
 + 클라이언트가 'parseResponse'라는 함수를 JSONP 요청의 콜백 함수로 지정하였다고 하면, 다음과 같은 HTML 태그가 문서에 삽입된다.

@@ -16,7 +16,7 @@
 ``` javascript
 // 쇼핑하우에 검색어에 'abc'라고 입력했을때 url
 
-'https://suggest-bar.daum.net/suggest?limit=10&mode=json&code=utf_in_out&q=abc&id=shoppinghow_suggest&_=1615358307452'
+'https://suggest-bar.daum.net/suggest?limit=10&mode=json&code=utf_in_out&q=abc&id=shoppinghow_suggest'
 ``` 
 ![image](https://user-images.githubusercontent.com/61257242/110589246-77933100-81b9-11eb-818c-2a90403c2580.png)
 

@@ -153,6 +153,9 @@ window["webpackJsonp"] = function webpackJsonpCallback(chunkIds, moreModules) {
 ```
 + jsonp를 사용하는 코드는 window 전역객체를 사용하는 코드가 보이던데 이런식으로 사용해야하나보다.. 
 
+
+### 내 코드 수정
+
 ```javascript
 function requestJsonp(word, callback) {
     const script = document.createElement('script');

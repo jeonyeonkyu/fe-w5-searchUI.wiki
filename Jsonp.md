@@ -152,4 +152,18 @@ window["webpackJsonp"] = function webpackJsonpCallback(chunkIds, moreModules) {
 }
 ```
 + jsonp를 사용하는 코드는 window 전역객체를 사용하는 코드가 보이던데 이런식으로 사용해야하나보다.. 
-+ 아직 저대로 하지는 않았는데 방법은 찾았다! (～￣▽￣)～
+
+```javascript
+function requestJsonp(word, callback) {
+    const script = document.createElement('script');
+    script.src = `https://suggest-bar.daum.net/suggest?callback=${callback}&limit=10&mode=json&code=utf_in_out&q=${word}&id=shoppinghow_suggest`;
+    document.body.append(script);
+  }
+
+  window['responseJsonpData'] = function (data) {
+    console.log(data)
+  }
+
+  requestJsonp('abc', 'responseJsonpData');
+```
++ 이런식으로 해결~ 어쩔 수 없는 전역 함수인 것 같다 (～￣▽￣)～

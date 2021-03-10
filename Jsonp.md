@@ -141,6 +141,8 @@ requestJsonp('abc', responseJsonpData);
 ### 결과
 + webpack의 변수 유효범위는 해당파일안에서만 접근 가능하다
 
++ ▼ 이미지는 아메리카노로 입력했을때 생성된 script
+
 ![image](https://user-images.githubusercontent.com/61257242/110594374-0c009200-81c0-11eb-889f-28daec891ef6.png)
 
 + Jsonp가 동작하게 하기 위해서는 script를 새로 생성해야 하는데 새로 생성한 스크립트에서는 접근을 할 수가 없는 것이었다!! 🎊

@@ -128,7 +128,7 @@ requestJsonp('abc', responseJsonpData);
 
 ![image](https://user-images.githubusercontent.com/61257242/110593762-546b8000-81bf-11eb-93bf-59034b1029b5.png)
 
-+ Source 탭에서 디버깅을 해본결과 존재하고있다!!
++ Source 탭에서 디버깅을 해본결과 responseJsonpData는 존재하고 있었다!!  왜 못찾는거지??
 
 <br>
 

@@ -162,9 +162,9 @@ window["webpackJsonp"] = function webpackJsonpCallback(chunkIds, moreModules) {
 ### 내 코드 수정
 
 ```javascript
-function requestJsonp(word, callback) {
+function requestJsonp(word, callbackName) {
     const script = document.createElement('script');
-    script.src = `https://suggest-bar.daum.net/suggest?callback=${callback}&limit=10&mode=json&code=utf_in_out&q=${word}&id=shoppinghow_suggest`;
+    script.src = `https://suggest-bar.daum.net/suggest?callback=${callbackName}&limit=10&mode=json&code=utf_in_out&q=${word}&id=shoppinghow_suggest`;
     document.body.append(script);
   }
 
